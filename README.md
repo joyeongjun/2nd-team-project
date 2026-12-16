@@ -7,7 +7,7 @@
 ![SQLite](https://img.shields.io/badge/DB-SQLite-003B57?style=flat-square)
 ![Arduino](https://img.shields.io/badge/Arduino-Mega%202560-00878F?style=flat-square)
 
-[조영준의 구현 기여](#조영준의-구현-기여) · [하드웨어 구성도](#하드웨어-구성도) · [시연](#시연) · [실행 방법](#실행-방법)
+[조영준의 구현 기여](#조영준의-구현-기여) · [하드웨어 구성도](#하드웨어-구성도) · [실행 방법](#실행-방법)
 
 ## 조영준의 구현 기여
 
@@ -46,12 +46,6 @@
 | 정지와 수거 | 현장 정지 스위치를 두고, 정상 제품 수거함과 불량 박스를 구분했습니다. |
 
 [Arduino 펌웨어 소스](hardware/ConveyorYoloControl/ConveyorYoloControl.ino)
-
-## 시연
-
-[![휴대폰이 검사부를 지나 회전 분류판 앞까지 이동하는 실제 컨베이어 시연](demo/preview.gif)](demo/production-line-demo.mp4)
-
-[실제 컨베이어 시연 영상 보기](demo/production-line-demo.mp4) · 제공된 팀 시연에서 검사 구역과 분류판이 보이는 장면을 발췌한 26초 무음 영상
 
 ## 시스템 흐름
 
@@ -107,4 +101,4 @@ dotnet run --project 02_UserApp/ProductionLine.UserApp
 
 - 전체 솔루션 빌드에서 오류와 경고가 없었습니다.
 - 임시 SQLite DB에서 설정한 초기 비밀번호로 관리자와 작업자 로그인을 확인했습니다.
-- 원격 명령 상태, 정지 응답, 컨베이어·센서 통신 처리는 모의 장치로 검증했습니다. 실제 하드웨어 장면은 팀 시연 영상에서 확인할 수 있습니다.
+- 원격 명령 상태, 정지 응답, 컨베이어·센서 통신 처리는 모의 장치로 검증했습니다.
